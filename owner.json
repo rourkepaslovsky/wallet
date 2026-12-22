@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "wallet": "ADhxxx/hJ3dFQg9Y",
+  "passkeys": [
+    {
+      "id": "xKq837FhNIMXiMCD9B9r7KXsJqk=",
+      "wrap": {
+        "iv": "XRuJHU8iB+A1Xvwa",
+        "data": "Hl9XPPH1Kq0rJLFX1Tg7ys0jeuYA8zIUMZsA1VMlaQcqwSh8ajf7pB1Z/q25hq2l"
+      },
+      "addedAt": 1797942850885
+    }
+  ],
+  "recovery": {
+    "salt": "WUTqX+NOhSdyWvniOzIWxg==",
+    "wrap": {
+      "iv": "Nv9rDvZL5tiYKJzB",
+      "data": "XcG7y95d74Qn9HiDrvdVW8z2otI2G64QnbMUeBIoJT4pHX2TbmKto5CmaQK7kXcx"
+    },
+    "madeAt": 1797942850885
+  },
+  "sync": {
+    "iv": "i0TAkSA1ksiYoGoQ",
+    "data": "gVFiS2zalvfy2Vre4XEb3yhTT0qfQjlMisv10QGEHl/rfkudmy7qxDvF6gfU0oiyOfcnEIt2+WzXk1mcVzotpqdXYZ0JDCGBob9b1gfmpe2j/ndKWT6hWaOl2RnWsB5vABQoTmvoN3lv3Q6ZFYtVb73NV0NL1NeVByNRnfzgzeufLg8QpUEgam/Ekocw",
+    "setAt": 1797943263788
+  },
+  "updatedAt": 1797943263788
+}
